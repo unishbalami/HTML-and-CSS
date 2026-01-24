@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="header">
+  <nav class="navbar">
+    <a class="logo" href="index.html" aria-label="SmartInventoryManager home">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><rect width="24" height="24" rx="4" fill="#0066cc"/><path d="M6 12h12M6 8h12M6 16h12" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/></svg>
+      <span>SmartInventoryManager</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="login.html">Login</a></li>
+      <li><a class="active" href="dashboard.html">Dashboard</a></li>
+      <li><a href="manage.html">Manage</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main class="dashboard-layout">
+  <aside class="sidebar" aria-label="Dashboard sidebar">
+    <nav>
+      <ul class="sidebar-links">
+        <li><a class="active" href="dashboard.html">Overview</a></li>
+        <li><a href="manage.html">Manage Inventory</a></li>
+        <li><a href="login.html">Account</a></li>
+      </ul>
+    </nav>
+  </aside>
+  <section class="dashboard-main">
+    <div class="grid stats">
+      <div class="card stat">Products</div>
+      <div class="card stat">Low Stock</div>
+      <div class="card stat">Categories</div>
+      <div class="card stat">Staff ></div>
+    </div>
+  </section>
+</main>
+
+</body>
+</html>
